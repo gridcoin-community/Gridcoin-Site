@@ -79,6 +79,20 @@ projects:
   stats: https://gridcoinstats.eu/project/gpugrid
   greylisted: 'yes'
 
+- name: Kessler@home
+  link: kesslerathome.org
+  goal: Kessler@home is a volunteer computing project studying the long-term stability of low Earth orbit.
+  sponsor: Independent project
+  cpu: 'yes'
+  gpu: 'yes'
+  nvidia: 'yes'
+  amd: 'yes'
+  intel: 'yes'
+  gdpr: 'no'
+  team: https://kesslerathome.org/team_display.php?teamid=31
+  stats: https://www.gridcoinstats.eu/project/kessler@home
+  greylisted: 'no'
+
 - name: Milkyway@home
   link: http://milkyway.cs.rpi.edu/milkyway/
   goal: Creation of a 3D map of the Milky Way galaxy using data gathered by the Sloan
