@@ -80,7 +80,7 @@ projects:
   greylisted: 'yes'
 
 - name: Kessler@home
-  link: kesslerathome.org
+  link: https://www.kesslerathome.org
   goal: Kessler@home is a volunteer computing project studying the long-term stability of low Earth orbit.
   sponsor: Independent project
   cpu: 'yes'
